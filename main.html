@@ -12,7 +12,7 @@
             margin: 0;
             font-family: Arial, sans-serif;
             background-color: #606060;
-             background-image: url(story.jpg);
+            background-image: url(toy-story-4-4k-k7.jpg);
             linear-gradient(135deg, lightblue, violet);
             background-size: cover;
             background-position: right buttom, center;
@@ -20,7 +20,7 @@
             min-height: 30px;
         }
         .container {
-            background-color: white;
+            background-color: blur;
             width: 94%;
             max-width: 1100px;
             min-height: 380px;
@@ -30,7 +30,8 @@
             justify-content: space-between;
             align-items: center;
             gap: 30px;
-            border: 1px solid #ccc;
+            border: 5px solid #502e16;
+            border-radius: 30px;
         }
         .anggota {
             flex: 1;
@@ -42,12 +43,13 @@
         }
         .anggota ol {
             padding-left: 20px;
-            font-size: 14px;
+            font-size: 15px;
             line-height: 2;
+            color: ;
         }
         .login {
             width: 280px;
-            border: 2px solid #999;
+            border: 3px solid #502e16;
             border-radius: 22px;
             padding: 20px;
             flex-shrink: 0;
@@ -79,13 +81,14 @@
             margin-bottom: 22px;
             border: 2px solid #999;
             font-size: 12px;
+            border-radius: 10px;
         }
         .login button {
             width: 100%;
             height: 30px;
             background-color: white;
             border: 1px solid #555;
-            border-radius: 8px;
+            border-radius: 15px;
             cursor: pointer;
             font-weight: bold;
         }
@@ -109,10 +112,12 @@
         <div class="anggota">
             <h1>Lotush Group</h1>
             <ol>
+                <b>
                 <li>0108633258- Danica Eliana Shabhit Ihsaniyah</li>
                 <li>0103942433- Fasya Aprilia Hafiztha</li>
                 <li>0104783402- Sovi Setya Ningsih</li>
                 <li>0111528817- Rori Clara Valenta</li>
+                </b>
             </ol>
         </div>
         <div class="login">
@@ -122,14 +127,16 @@
             </div>
             <form onsubmit="masuk(event)">
                 <input
+                    style="background-color: pink;"
                     type="text"
-                    placeholder="akun username"
+                    placeholder="username"
                     required>
                 <input
+                    style="background-color: rgb(137, 188, 236);"
                     type="password"
-                    placeholder="kata sandi"
+                    placeholder="password"
                     required>
-                <button type="submit">Masuk</button>
+                <button type="submit" style="background-color: rgb(247, 177, 123);">login</button>
             </form>
         </div>
     </div>
